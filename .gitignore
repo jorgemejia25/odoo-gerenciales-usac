@@ -1,0 +1,25 @@
+# Datos de PostgreSQL (generados al correr docker compose)
+postgresql/pgdata/
+
+# Volúmenes y datos de Odoo generados en runtime
+odoo-data/
+
+# Archivos temporales del setup
+/tmp/odoo_create_resp.html
+/tmp/odoo_cookie.txt
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log

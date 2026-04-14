@@ -1,0 +1,16 @@
+Internal Reference,Name,Sales Price,Cost,Category,Quantity On Hand,Product Type,Can be Purchased,Can be Sold,Unit of Measure,Purchase Unit of Measure
+PROD-001,Laptop Dell Inspiron 15,4500.00,3200.00,Tecnología / Computadoras,25,Storable Product,TRUE,TRUE,Units,Units
+PROD-002,Mouse Inalámbrico Logitech,250.00,150.00,Tecnología / Periféricos,80,Storable Product,TRUE,TRUE,Units,Units
+PROD-003,Teclado Mecánico RGB,650.00,400.00,Tecnología / Periféricos,60,Storable Product,TRUE,TRUE,Units,Units
+PROD-004,Monitor LED 24 pulgadas,3200.00,2200.00,Tecnología / Monitores,30,Storable Product,TRUE,TRUE,Units,Units
+PROD-005,Auriculares Bluetooth Sony,1800.00,1100.00,Tecnología / Audio,45,Storable Product,TRUE,TRUE,Units,Units
+PROD-006,Webcam Full HD 1080p,850.00,500.00,Tecnología / Periféricos,55,Storable Product,TRUE,TRUE,Units,Units
+PROD-007,Disco Duro Externo 1TB,900.00,600.00,Tecnología / Almacenamiento,40,Storable Product,TRUE,TRUE,Units,Units
+PROD-008,Hub USB-C 7 Puertos,550.00,320.00,Tecnología / Accesorios,70,Storable Product,TRUE,TRUE,Units,Units
+PROD-009,Silla Ergonómica Ejecutiva,5500.00,3800.00,Mobiliario / Oficina,15,Storable Product,TRUE,TRUE,Units,Units
+PROD-010,Escritorio Standing Desk,8500.00,6000.00,Mobiliario / Oficina,10,Storable Product,TRUE,TRUE,Units,Units
+PROD-011,Impresora Láser HP,2800.00,1900.00,Tecnología / Impresoras,20,Storable Product,TRUE,TRUE,Units,Units
+PROD-012,Papel Bond Resma 500 hojas,45.00,28.00,Papelería / Papel,200,Storable Product,TRUE,TRUE,Units,Units
+PROD-013,Cartucho Tinta Negro HP,180.00,110.00,Tecnología / Consumibles,90,Storable Product,TRUE,TRUE,Units,Units
+PROD-014,Cartucho Tinta Color HP,220.00,140.00,Tecnología / Consumibles,75,Storable Product,TRUE,TRUE,Units,Units
+PROD-015,Router WiFi 6 ASUS,1500.00,950.00,Tecnología / Redes,35,Storable Product,TRUE,TRUE,Units,Units

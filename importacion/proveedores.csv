@@ -1,0 +1,9 @@
+Name,Email,Phone,Street,City,State,Zip,Country,Supplier Rank,Company Type,Payment Terms,Tags
+Dell Technologies GT,proveedores.gt@dell.com,+502 2200-1234,Zona Franca ZOLIC Lote 45,Guatemala City,Guatemala,01013,Guatemala,1,Company,30 days,Tecnología
+Logitech Distribuciones,ventas@logitech-gt.com,+502 2300-5678,Calzada Roosevelt 22-43 Zona 11,Guatemala City,Guatemala,01011,Guatemala,1,Company,15 days,Periféricos
+Sony Electronics CA,orders@sony-ca.com,+502 2400-9012,Avenida Petapa 55-20 Zona 12,Guatemala City,Guatemala,01012,Guatemala,1,Company,30 days,Electrónicos
+HP Guatemala,suministros@hp.com.gt,+502 2500-3456,Bulevar Los Cuchumatanes 10-00,Guatemala City,Guatemala,01015,Guatemala,1,Company,End of Month,Tecnología
+ASUS Distribuciones,distribuciones@asus.gt,+502 2600-7890,7 Avenida 6-22 Zona 9,Guatemala City,Guatemala,01009,Guatemala,1,Company,45 days,Tecnología
+Papelería Nacional S.A.,ventas@papelerianacional.gt,+502 2700-2345,18 Calle 10-55 Zona 1,Guatemala City,Guatemala,01001,Guatemala,1,Company,Immediate,Papelería
+Muebles y Oficinas GT,info@mueblesgt.com,+502 2800-6789,Carretera al Atlántico km 15,Guatemala City,Guatemala,01009,Guatemala,1,Company,30 days,Mobiliario
+TecnoDistribuidora,compras@tecnodist.gt,+502 2900-0123,12 Calle 2-04 Zona 1,Guatemala City,Guatemala,01001,Guatemala,1,Company,15 days,Tecnología
